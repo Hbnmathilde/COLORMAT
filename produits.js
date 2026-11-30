@@ -9,7 +9,6 @@ const produits=[
   {nom:"Tshirt femme assise",prix:"35 €",description:"",image:"images/produit7.jpg",stripe:"https://buy.stripe.com/00waEY93l8lFbojejsaEE07",public:"adulte",type:"tshirt"},
   {nom:"Tshirt coeur",prix:"35 €",description:"",image:"images/produit8.jpg",stripe:"https://buy.stripe.com/4gM14o3J1bxR63ZgrAaEE08",public:"adulte",type:"tshirt"},
   {nom:"Tshirt femme en tailleur",prix:"35 €",description:"Tshirt femme en tailleur",image:"images/produit9.jpg",stripe:"https://buy.stripe.com/8x2fZicfx0Tdboj4ISaEE09",public:"adulte",type:"tshirt"},
-  {nom:"Veste enfant lion",prix:"25 €",description:"Veste enfant upcyclée, sérigraphiée et cousue main. Taille unique 5ans",image:"images/produit10.jpg",stripe:"https://buy.stripe.com/5kQ4gAa7p8lF8c76R0aEE0a",public:"enfant",type:"veste"},
   {nom:"Kway orange croco",prix:"25 €",description:"kway enfant upcyclé sérigraphié et cousu main. Taille unique 6 ans",image:"images/produit11.jpg",stripe:"https://buy.stripe.com/aFa14obbtbxRcsngrAaEE0b",public:"enfant",type:"veste"},
   {nom:"Veste velour marron croco",prix:"25 €",description:"Veste enfant upcyclée, sérigraphiée et cousue main. Taille unique 5ans",image:"images/produit12.jpg",stripe:"https://buy.stripe.com/00wcN6djB0Td8c72AKaEE0c",public:"enfant",type:"veste"},
   {nom:"Sweat enfant croco",prix:"25€",description:"Sweat enfant neuf, sérigraphiée et cousue main. Taille unique 5ans",image:"images/produit13.jpg",stripe:"https://buy.stripe.com/7sY3cwbbteK3eAvgrAaEE0d",public:"enfant",type:"veste"},
